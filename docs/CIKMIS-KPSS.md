@@ -339,7 +339,7 @@ Sınır sorular (öncelik): şekil/formülü metne çıkmayan matematik ve istat
 ## 2026 MEB-AGS ve ÖABT (yüzde 10)
 
 - Kaynak: ÖSYM "2026-AGS ve 2026-ÖABT Temel Soru Kitapçıklarının Yayımlanması (%10)" (sınav 26 Temmuz 2026). Tam kitapçık yayımlanmadı.
-- `2026-ags`: oturum `AGS`, tek test `ags` (80 soru; yayımlanan 4, 16, 35, 42, 46, 57, 67, 76). Kitapçıkta bölüm başlığı yok; ders her sorunun içeriğinden: `kpss_ags_sozel|sayisal|tarih|cografya|egitim|mevzuat` (ilk beşi GY/GK/EB alt konularının aynısı, mevzuat yeni).
+- `2026-ags`: oturum `AGS`, tek test `ags` (80 soru; yayımlanan 4, 16, 35, 42, 46, 57, 67, 76). Kitapçıkta bölüm başlığı yok; ders her sorunun içeriğinden: `kpss_ags_sozel|sayisal|tarih|cografya|egitim|mevzuat` (ilk beşi GY/GK/EB alt konularının aynısı; mevzuat ÖSYM "AGS Konu Dağılımı", 8 Ocak 2026: anayasa ve insan hakları, 1739, 222, 7528).
 - `2026-oabt`: oturum `OABT`, 17 branş × 5 soru (testler 50 soruluk; İngilizce yayımlanmadı). Yeni branş `ozel-egitim` (`kpss_oabt_ozel_egitim`). Kimya/Kimya Teknolojisi -> `kimya`, Din Kültürü/İHL Meslek Dersleri -> `din-kulturu-ve-ahlak-bilgisi`.
 - Her iki belgede `"sinav": "MEB-AGS"` (ÖABT'nin AGS'nin alan testi olduğunu belirtir).
 - Etiket: anonim kör A ve B2 turu (93 soru), 4 uyuşmazlık sayfa görselinden hakem kararıyla.

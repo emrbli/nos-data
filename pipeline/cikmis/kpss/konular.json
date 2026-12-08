@@ -297,10 +297,10 @@
    "ad": "AGS Mevzuat",
    "test": "ags",
    "konular": {
-    "ogretmenlik-meslegi-kanunu": "7528 sayılı Öğretmenlik Mesleği Kanunu",
+    "anayasa-insan-haklari": "Anayasa ve insan hakları hukuku",
     "milli-egitim-temel-kanunu": "1739 sayılı Millî Eğitim Temel Kanunu",
-    "devlet-memurlari-kanunu": "657 sayılı Devlet Memurları Kanunu",
-    "diger-mevzuat": "Diğer eğitim mevzuatı"
+    "ilkogretim-ve-egitim-kanunu": "222 sayılı İlköğretim ve Eğitim Kanunu",
+    "ogretmenlik-meslegi-kanunu": "7528 sayılı Öğretmenlik Mesleği Kanunu"
    }
   },
   "kpss_oabt_beden_egitimi": {
