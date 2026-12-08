@@ -1,6 +1,6 @@
 """KPSS ÇIKMIŞ SORU DİZİNİ: YKS hattının (`pipeline/cikmis`) birebir aynı biçimi.
 
-Çıktı (release varlığı, bu tur YAYINLANMADI): `dist/cikmis-kpss.json` (künye dizini),
+Çıktı (release varlığı; v8-2026-09-13 ile yayında): `dist/cikmis-kpss.json` (künye dizini),
 `dist/cikmis-kpss-gorsel.json` + `dist/cikmis-kpss-gorsel-<ders>.bin` (soru görselleri).
 Adlar YKS'nin `cikmis*.{json,bin}` adlarıyla çakışmaz; YKS dosyalarına ve nos.db'ye dokunulmaz.
 

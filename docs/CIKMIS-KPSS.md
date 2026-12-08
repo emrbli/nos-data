@@ -1,6 +1,6 @@
 # KPSS çıkmış soru dizini (pipeline/cikmis/kpss)
 
-YKS hattının (`pipeline/cikmis`) birebir aynı biçimi. Bu tur YAYINLANMADI; çıktılar `dist/` altında hazır.
+YKS hattının (`pipeline/cikmis`) birebir aynı biçimi. v8-2026-09-13 release'inde yayında (`cikmis-kpss.json`, `cikmis-kpss-gorsel.json`, 36 `cikmis-kpss-gorsel-*.bin`).
 
 ## Kapsam ve gerçek
 - Kapsam (2026-11-24, patron kararı): 2018-2026, nosakademi-web `cikmis-sorular-arsivi.ts` kayıtlarından Lisans GY-GK, Eğitim Bilimleri, Ön Lisans, Ortaöğretim, Alan Bilgisi (A grubu, 9 test: huk, ikt, isl, ist, kamu, mal, muh, ui, ceei) ve DHBT. ÖABT (18 branş, 2018-2024) 2026-11-24'te eklendi (aşağıda). Alan/GY-GK/EB/DHBT 41 belge, 3251 soru; ÖABT 7 belge, 5279 soru; toplam 48 belge, 8530 soru (içeriksiz iptal olan 4 soru yayımlanmaz: 2019 Alan Muhasebe 30, 2020 ÖABT Beden Eğitimi 55, Din Kültürü 74, Okul Öncesi 52). Belge kimlikleri sitedeki kayıt kimlikleriyle aynıdır.
