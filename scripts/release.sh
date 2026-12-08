@@ -61,9 +61,9 @@ for k,v in sorted(json.load(open(sys.argv[1]))['paketler'].items()):
   echo "dosya:  cikmis-kpss.json sha256 $SHA"
   echo "dosya:  cikmis-kpss-gorsel.json + ${#KBINS[@]} paket"
   if [[ $DRY_RUN -eq 1 ]]; then echo "(dry-run, yüklenmedi)"; exit 0; fi
-  for f in "${KBINS[@]}"; do gh release upload "$TAG" "$f" --repo "$REPO"; done
-  gh release upload "$TAG" "$KG" --repo "$REPO"
-  gh release upload "$TAG" "$KIDX" --repo "$REPO"
+  for f in "${KBINS[@]}"; do gh release upload "$TAG" "$f" --repo "$REPO" --clobber; done
+  gh release upload "$TAG" "$KG" --repo "$REPO" --clobber
+  gh release upload "$TAG" "$KIDX" --repo "$REPO" --clobber
   FAIL=0
   for a in "$KIDX" "$KG" "${KBINS[@]}"; do
     n=$(basename "$a"); want=$(shasum -a 256 "$a" | cut -d' ' -f1)

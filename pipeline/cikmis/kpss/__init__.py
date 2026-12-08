@@ -24,5 +24,5 @@ Hat (nos-data kökünden):
   uv run --with pdfplumber --with pypdf python -m pipeline.cikmis.kpss.paketle    # -> dist/cikmis-kpss.json
   uv run --with pdfplumber --with pypdfium2 --with pillow python -m pipeline.cikmis.kpss.kirp
   uv run python -m pipeline.cikmis.kpss.gorsel_paketle
-  scripts/release.sh --cikmis-kpss [--dry-run]   # YAYIN: bu tur çalıştırılmadı
+  scripts/release.sh --cikmis-kpss [--dry-run]   # varlıkları son release'e --clobber ile yükler
 """
