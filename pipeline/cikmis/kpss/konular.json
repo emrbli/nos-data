@@ -229,29 +229,20 @@
    "ad": "AGS Sözel Yetenek",
    "test": "ags",
    "konular": {
-    "paragraf": "Paragraf",
-    "cumlede-anlam": "Cümlede anlam",
     "sozcukte-anlam": "Sözcükte anlam",
-    "sozel-mantik": "Sözel mantık ve akıl yürütme",
-    "anlatim-bozuklugu": "Anlatım bozuklukları",
-    "yazim-kurallari": "Yazım kuralları",
-    "noktalama": "Noktalama işaretleri",
-    "ses-yapi-sozcuk-turleri": "Ses bilgisi, yapı bilgisi ve sözcük türleri",
-    "cumle-ogeleri": "Cümle ögeleri ve cümle türleri"
+    "cumlede-anlam": "Cümlede anlam",
+    "anlatimin-olusmasi": "Anlatımın oluşması",
+    "paragraf": "Paragrafta anlam",
+    "sozel-mantik": "Sözel mantık"
    }
   },
   "kpss_ags_sayisal": {
    "ad": "AGS Sayısal Yetenek",
    "test": "ags",
    "konular": {
-    "temel-kavramlar": "Temel kavramlar ve sayılar",
-    "problemler": "Problemler",
-    "sayisal-mantik": "Sayısal mantık ve muhakeme",
-    "cebir": "Üslü ve köklü sayılar, çarpanlara ayırma, denklem ve eşitsizlik",
-    "oran-oranti": "Oran-orantı, mutlak değer, basit eşitsizlikler",
-    "kumeler-fonksiyonlar": "Kümeler, fonksiyonlar, işlem, modüler aritmetik",
-    "olasilik": "Permütasyon, kombinasyon, olasılık",
-    "geometri": "Geometri"
+    "temel-matematik": "Temel matematik",
+    "grafik-tablo-yorumlama": "Grafik ve tablo yorumlama",
+    "mantiksal-muhakeme": "Mantıksal muhakeme problemleri"
    }
   },
   "kpss_ags_tarih": {
@@ -283,15 +274,17 @@
    "ad": "AGS Eğitim Bilimleri ve Türk Millî Eğitim Sistemi",
    "test": "ags",
    "konular": {
-    "ogretim-ilke-ve-yontemleri": "Öğretim ilke ve yöntemleri",
+    "egitimin-temelleri": "Eğitimin tarihî, felsefi, toplumsal, ekonomik ve politik temelleri",
+    "ogretim-ilke-ve-yontemleri": "Öğretim yöntem ve teknikleri",
     "sinif-yonetimi": "Sınıf yönetimi",
-    "ogretim-teknolojileri": "Öğretim teknolojileri ve materyal tasarımı",
-    "program-gelistirme": "Program geliştirme",
-    "olcme-ve-degerlendirme": "Ölçme ve değerlendirme",
+    "program-okuryazarligi": "Program okuryazarlığı",
+    "olcme-ve-degerlendirme": "Eğitimde ölçme ve değerlendirme",
     "ogrenme-psikolojisi": "Öğrenme psikolojisi",
     "gelisim-psikolojisi": "Gelişim psikolojisi",
-    "rehberlik-ve-ozel-egitim": "Rehberlik ve özel eğitim",
-    "turk-milli-egitim-sistemi": "Türk Millî Eğitim Sistemi ve Türkiye Yüzyılı Maarif Modeli"
+    "rehberlik": "Rehberlik",
+    "ogretim-teknolojileri": "Eğitim ve öğretim teknolojileri",
+    "turk-milli-egitim-sistemi": "Türk Millî Eğitim Sisteminin genel yapısı",
+    "maarif-modeli": "Türkiye Yüzyılı Maarif Modeli"
    }
   },
   "kpss_ags_mevzuat": {

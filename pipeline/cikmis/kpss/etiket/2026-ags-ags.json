@@ -4,7 +4,7 @@
   "etiketleme": {"tarih": "2026-12-08", "yontem": "iki bağımsız etiketleme (bu hat + nosakademi-web dizini ya da ayrı ikinci etiketleyici); uyuşmayanlar üçüncü karar (hakem); insan denetimi bekliyor"},
   "sorular": [
     {"no": 4, "sayfa": 4, "konu": "kpss_ags_sozel.paragraf", "altKonu": null, "ekKonu": null, "cevap": "C", "iptal": false, "etiket": "cift-onay"},
-    {"no": 16, "sayfa": 9, "konu": "kpss_ags_sayisal.temel-kavramlar", "altKonu": null, "ekKonu": null, "cevap": "B", "iptal": false, "etiket": "cift-onay"},
+    {"no": 16, "sayfa": 9, "konu": "kpss_ags_sayisal.temel-matematik", "altKonu": null, "ekKonu": null, "cevap": "B", "iptal": false, "etiket": "cift-onay"},
     {"no": 35, "sayfa": 13, "konu": "kpss_ags_tarih.ataturk-donemi", "altKonu": null, "ekKonu": null, "cevap": "B", "iptal": false, "etiket": "cift-onay"},
     {"no": 42, "sayfa": 15, "konu": "kpss_ags_cografya.iklim-bitki", "altKonu": null, "ekKonu": null, "cevap": "D", "iptal": false, "etiket": "hakem"},
     {"no": 46, "sayfa": 15, "konu": "kpss_ags_egitim.ogretim-ilke-ve-yontemleri", "altKonu": null, "ekKonu": null, "cevap": "E", "iptal": false, "etiket": "cift-onay"},
