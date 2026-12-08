@@ -2897,6 +2897,211 @@
    "yayimUrl": "https://www.osym.gov.tr/2024kpss-lisans-ogretmenlik-alan-bilgisi-testi-oabt-temel-soru-kitapciklari-ve-cevap-anahtarlari-10",
    "cozumUrl": null,
    "sinavTarihi": "2024-08-04"
+  },
+  {
+   "id": "2026-ags",
+   "yil": 2026,
+   "oturum": "AGS",
+   "kapsam": "yuzde10",
+   "testler": [
+    "ags"
+   ],
+   "dersler": [
+    "kpss_ags_sozel",
+    "kpss_ags_sayisal",
+    "kpss_ags_tarih",
+    "kpss_ags_cografya",
+    "kpss_ags_egitim",
+    "kpss_ags_mevzuat"
+   ],
+   "kitapcikUrl": null,
+   "kitapciklar": {
+    "ags": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-testi-ve-cevap-anahtari-10-26z1re9o.pdf"
+   },
+   "kaynaklar": [
+    {
+     "pdf": "2026-ags/ags.pdf",
+     "testler": [
+      "ags"
+     ]
+    }
+   ],
+   "yayimUrl": "https://www.osym.gov.tr/2026-ags-ve-2026-oabt-temel-soru-kitapciklarinin-yayimlanmasi-10",
+   "cozumUrl": null,
+   "sinavTarihi": "2026-07-26",
+   "sinav": "MEB-AGS"
+  },
+  {
+   "id": "2026-oabt",
+   "yil": 2026,
+   "oturum": "OABT",
+   "kapsam": "yuzde10",
+   "testler": [
+    "beden-egitimi",
+    "biyoloji",
+    "cografya",
+    "din-kulturu-ve-ahlak-bilgisi",
+    "fen-bilimleri",
+    "fizik",
+    "ilkogretim-matematik",
+    "kimya",
+    "matematik-lise",
+    "okul-oncesi",
+    "ozel-egitim",
+    "rehberlik",
+    "sinif-ogretmenligi",
+    "sosyal-bilgiler",
+    "tarih",
+    "turk-dili-ve-edebiyati",
+    "turkce"
+   ],
+   "dersler": [
+    "kpss_oabt_beden_egitimi",
+    "kpss_oabt_biyoloji",
+    "kpss_oabt_cografya",
+    "kpss_oabt_din_kulturu_ve_ahlak_bilgisi",
+    "kpss_oabt_fen_bilimleri",
+    "kpss_oabt_fizik",
+    "kpss_oabt_ilkogretim_matematik",
+    "kpss_oabt_kimya",
+    "kpss_oabt_matematik_lise",
+    "kpss_oabt_okul_oncesi",
+    "kpss_oabt_ozel_egitim",
+    "kpss_oabt_rehberlik",
+    "kpss_oabt_sinif_ogretmenligi",
+    "kpss_oabt_sosyal_bilgiler",
+    "kpss_oabt_tarih",
+    "kpss_oabt_turk_dili_ve_edebiyati",
+    "kpss_oabt_turkce"
+   ],
+   "kitapcikUrl": null,
+   "kitapciklar": {
+    "beden-egitimi": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-beden-egitimi-testi-ve-cevap-anahtari-10-26ale083.pdf",
+    "biyoloji": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-biyoloji-testi-ve-cevap-anahtari-10-266qx0zq.pdf",
+    "cografya": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-cografya-testi-ve-cevap-anahtari-10-261rc94c.pdf",
+    "din-kulturu-ve-ahlak-bilgisi": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-din-kulturu-ve-ahlak-bilgisimam-hatip-lisesi-meslek-dersleri-testi-ve-cevap-anahtari-10-2656vn6r.pdf",
+    "fen-bilimleri": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-fen-bilimleri-testi-ve-cevap-anahtari-10-26rlg3li.pdf",
+    "fizik": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-fizik-testi-ve-cevap-anahtari-10-26j3ckn8.pdf",
+    "ilkogretim-matematik": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-lkogretim-matematik-testi-ve-cevap-anahtari-10-26xn5icr.pdf",
+    "kimya": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-kimya-kimya-teknolojisi-testi-ve-cevap-anahtari-10-260mf7l8.pdf",
+    "matematik-lise": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-matematik-testi-ve-cevap-anahtari-10-265gnoi5.pdf",
+    "okul-oncesi": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-okul-oncesi-testi-ve-cevap-anahtari-10-260s78ru.pdf",
+    "ozel-egitim": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-ozel-egitim-testi-ve-cevap-anahtari-10-26x8enb2.pdf",
+    "rehberlik": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-rehberlik-testi-ve-cevap-anahtari-10-26z1r5po.pdf",
+    "sinif-ogretmenligi": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-sinif-ogretmenligi-testi-ve-cevap-anahtari-10-26em5j3w.pdf",
+    "sosyal-bilgiler": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-sosyal-bilgiler-testi-ve-cevap-anahtari-10-268bvwzk.pdf",
+    "tarih": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-tarih-testi-ve-cevap-anahtari-10-267zotnq.pdf",
+    "turk-dili-ve-edebiyati": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-turk-dili-ve-edebiyati-testi-ve-cevap-anahtari-10-26r361cm.pdf",
+    "turkce": "https://dokuman.osym.gov.tr/web/2026/7/2026-meb-ags-ogretmenlik-alan-bilgisi-turkce-testi-ve-cevap-anahtari-10-26llw97b.pdf"
+   },
+   "kaynaklar": [
+    {
+     "pdf": "2026-oabt/beden-egitimi.pdf",
+     "testler": [
+      "beden-egitimi"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/biyoloji.pdf",
+     "testler": [
+      "biyoloji"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/cografya.pdf",
+     "testler": [
+      "cografya"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/din-kulturu-ve-ahlak-bilgisi.pdf",
+     "testler": [
+      "din-kulturu-ve-ahlak-bilgisi"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/fen-bilimleri.pdf",
+     "testler": [
+      "fen-bilimleri"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/fizik.pdf",
+     "testler": [
+      "fizik"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/ilkogretim-matematik.pdf",
+     "testler": [
+      "ilkogretim-matematik"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/kimya.pdf",
+     "testler": [
+      "kimya"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/matematik-lise.pdf",
+     "testler": [
+      "matematik-lise"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/okul-oncesi.pdf",
+     "testler": [
+      "okul-oncesi"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/ozel-egitim.pdf",
+     "testler": [
+      "ozel-egitim"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/rehberlik.pdf",
+     "testler": [
+      "rehberlik"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/sinif-ogretmenligi.pdf",
+     "testler": [
+      "sinif-ogretmenligi"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/sosyal-bilgiler.pdf",
+     "testler": [
+      "sosyal-bilgiler"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/tarih.pdf",
+     "testler": [
+      "tarih"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/turk-dili-ve-edebiyati.pdf",
+     "testler": [
+      "turk-dili-ve-edebiyati"
+     ]
+    },
+    {
+     "pdf": "2026-oabt/turkce.pdf",
+     "testler": [
+      "turkce"
+     ]
+    }
+   ],
+   "yayimUrl": "https://www.osym.gov.tr/2026-ags-ve-2026-oabt-temel-soru-kitapciklarinin-yayimlanmasi-10",
+   "cozumUrl": null,
+   "sinavTarihi": "2026-07-26",
+   "sinav": "MEB-AGS"
   }
  ]
 }

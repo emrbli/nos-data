@@ -335,3 +335,12 @@ Sınır sorular (öncelik): şekil/formülü metne çıkmayan matematik ve istat
 
 ### Kör yeniden etiketleme (önceki 18 belge, 2026-11-24)
 2019-alan, 2020-alan, DHBT (4 belge), 2018 GY-GK/Ön Lisans/Ortaöğretim/EB ve 2019-2021 GY-GK/EB/Ön Lisans/Ortaöğretim (2.176 soru) numarasız, karışık, anonim kör A turuyla yeniden etiketlendi; eski A ve hakem kararları kapsamda geçersiz sayıldı. 8 A ajanı (7 + eksik 245 soru için c8) içerikten tek tek etiketlediğini bildirdi (konum/aralık/betik ile etiket üretme yok; sapmalar: 20 yerine 25-70 soruda bir yazım, c3 satır aralığı hatası düzeltildi, c5 parça dosyalarını birleştirdi). A ile site uyuşması %91,2 (eski A %91,1); 191 uyuşmazlık sayfa görseliyle hakem turuna gitti (98 A, 84 B, 9 üçüncü; 38 kararda konum ipucu tie-break olarak kullanıldı, `tb:true`). 92 etiketin konusu değişti. Hakem ajanları docs/ okumadı.
+
+## 2026 MEB-AGS ve ÖABT (yüzde 10)
+
+- Kaynak: ÖSYM "2026-AGS ve 2026-ÖABT Temel Soru Kitapçıklarının Yayımlanması (%10)" (sınav 26 Temmuz 2026). Tam kitapçık yayımlanmadı.
+- `2026-ags`: oturum `AGS`, tek test `ags` (80 soru; yayımlanan 4, 16, 35, 42, 46, 57, 67, 76). Kitapçıkta bölüm başlığı yok; ders her sorunun içeriğinden: `kpss_ags_sozel|sayisal|tarih|cografya|egitim|mevzuat` (ilk beşi GY/GK/EB alt konularının aynısı, mevzuat yeni).
+- `2026-oabt`: oturum `OABT`, 17 branş × 5 soru (testler 50 soruluk; İngilizce yayımlanmadı). Yeni branş `ozel-egitim` (`kpss_oabt_ozel_egitim`). Kimya/Kimya Teknolojisi -> `kimya`, Din Kültürü/İHL Meslek Dersleri -> `din-kulturu-ve-ahlak-bilgisi`.
+- Her iki belgede `"sinav": "MEB-AGS"` (ÖABT'nin AGS'nin alan testi olduğunu belirtir).
+- Etiket: anonim kör A ve B2 turu (93 soru), 4 uyuşmazlık sayfa görselinden hakem kararıyla.
+- `metin.py`: filigran cevap harfine bitişebiliyor ("DOĞRU CEVAP: Cc", 2026 sınıf öğretmenliği 38); desen buna göre gevşetildi.

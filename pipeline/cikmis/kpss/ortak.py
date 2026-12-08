@@ -35,8 +35,10 @@ TESTLER: dict[str, list[tuple[str, int, str]]] = {
     # ÖABT: branş başına test (site dizini `oabt-<branş>.json`); soru adedi PDF'ten okunur (0 = otomatik: 2018'de 50, sonra 75).
     "OABT": [(t, 0, None) for t in (
         "beden-egitimi", "biyoloji", "cografya", "din-kulturu-ve-ahlak-bilgisi", "fen-bilimleri", "fizik", "ilkogretim-matematik",
-        "imam-hatip-lisesi-meslek-dersleri", "ingilizce", "kimya", "matematik-lise", "okul-oncesi", "rehberlik",
+        "imam-hatip-lisesi-meslek-dersleri", "ingilizce", "kimya", "matematik-lise", "okul-oncesi", "ozel-egitim", "rehberlik",
         "sinif-ogretmenligi", "sosyal-bilgiler", "tarih", "turk-dili-ve-edebiyati", "turkce")],
+    # MEB-AGS (2026-): 80 soruluk tek test; ders (kpss_ags_*) her sorunun içeriğinden belirlenir.
+    "AGS": [("ags", 80, None)],
     # DHBT: her düzey PDF'inde DHBT-1 (hepsinde aynı; lisans PDF'inden alınır) ve o düzeyin DHBT-2'si.
     "DHBT": [
         ("dhbt1", 20, r"DHBT-1"), ("dhbt2-lisans", 20, r"DHBT-2"),
@@ -45,7 +47,7 @@ TESTLER: dict[str, list[tuple[str, int, str]]] = {
 }
 # Yayımlanan soru sayısı (yüzde 10): test başına. Tam kapsamda (2019-2021) basılı adetin tamamı.
 YAYIMLANAN = {
-    "gy": 6, "gk": 6, "eb": 8,
+    "gy": 6, "gk": 6, "eb": 8, "ags": 8,
     **{k: 4 for k in ("huk", "ikt", "isl", "ist", "kamu", "mal", "muh", "ui", "ceei")},
     "dhbt1": 2, "dhbt2-lisans": 2, "dhbt2-onlisans": 2, "dhbt2-ortaogretim": 2,
 }
@@ -56,7 +58,7 @@ def beklenen(belge: dict, test: str, adet: int) -> int | None:
     return adet if belge["kapsam"] == "tam" else YAYIMLANAN.get(test)
 
 # `kitapciklar` ({test: PDF adresi}) yalnız her testi ayrı PDF olan belgelerde (alan, DHBT) vardır; orada `kitapcikUrl` null'dır.
-BELGE_ALANLARI = ("id", "yil", "oturum", "kapsam", "dersler", "kitapcikUrl", "kitapciklar", "yayimUrl", "cozumUrl")
+BELGE_ALANLARI = ("id", "yil", "oturum", "kapsam", "dersler", "kitapcikUrl", "kitapciklar", "yayimUrl", "cozumUrl", "sinav")
 SORU_ALANLARI = ("id", "belge", "test", "no", "sayfa", "konu", "altKonu", "ekKonu", "cevap", "iptal", "cevapDegisti", "etiket")
 
 ETIKET_TURLERI = {"cift-onay", "hakem", "insan", "belirsiz"}

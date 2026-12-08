@@ -26,7 +26,7 @@ import pdfplumber
 from ..kirp import etiketler, icerik_alani
 from .ortak import METIN_DIZINI, YAYIMLANAN, belgeler, gruplar
 
-CEVAP = re.compile(r"DOĞRU\s+CEVAP:\s*([A-E])\b")
+CEVAP = re.compile(r"DOĞRU\s+CEVAP:\s*([A-E])(?![A-Z])")  # filigran harfi bitişebilir (2026 ÖABT sınıf öğr. "Cc")
 
 
 def cevap_satirlari(sayfa) -> list[dict]:

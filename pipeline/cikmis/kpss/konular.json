@@ -225,6 +225,84 @@
     "dini-hitabet": "Dini hitabet"
    }
   },
+  "kpss_ags_sozel": {
+   "ad": "AGS Sözel",
+   "test": "ags",
+   "konular": {
+    "paragraf": "Paragraf",
+    "cumlede-anlam": "Cümlede anlam",
+    "sozcukte-anlam": "Sözcükte anlam",
+    "sozel-mantik": "Sözel mantık ve akıl yürütme",
+    "anlatim-bozuklugu": "Anlatım bozuklukları",
+    "yazim-kurallari": "Yazım kuralları",
+    "noktalama": "Noktalama işaretleri",
+    "ses-yapi-sozcuk-turleri": "Ses bilgisi, yapı bilgisi ve sözcük türleri",
+    "cumle-ogeleri": "Cümle ögeleri ve cümle türleri"
+   }
+  },
+  "kpss_ags_sayisal": {
+   "ad": "AGS Sayısal",
+   "test": "ags",
+   "konular": {
+    "temel-kavramlar": "Temel kavramlar ve sayılar",
+    "problemler": "Problemler",
+    "sayisal-mantik": "Sayısal mantık ve muhakeme",
+    "cebir": "Üslü ve köklü sayılar, çarpanlara ayırma, denklem ve eşitsizlik",
+    "oran-oranti": "Oran-orantı, mutlak değer, basit eşitsizlikler",
+    "kumeler-fonksiyonlar": "Kümeler, fonksiyonlar, işlem, modüler aritmetik",
+    "olasilik": "Permütasyon, kombinasyon, olasılık",
+    "geometri": "Geometri"
+   }
+  },
+  "kpss_ags_tarih": {
+   "ad": "AGS Tarih",
+   "test": "ags",
+   "konular": {
+    "islamiyet-oncesi": "İslamiyet öncesi Türk tarihi",
+    "turk-islam-devletleri": "İlk Türk-İslam devletleri ve Türkiye Selçukluları",
+    "osmanli-kurulus-gerileme": "Osmanlı kuruluş, yükselme, duraklama ve gerileme dönemleri",
+    "osmanli-dagilma": "Osmanlı dağılma dönemi ve 20. yüzyıl başı",
+    "kurtulus-savasi": "Kurtuluş Savaşı hazırlık dönemi ve cepheler",
+    "ataturk-donemi": "Atatürk ilke ve inkılapları, Atatürk dönemi iç ve dış politika",
+    "cagdas-tarih": "Çağdaş Türk ve dünya tarihi"
+   }
+  },
+  "kpss_ags_cografya": {
+   "ad": "AGS Coğrafya",
+   "test": "ags",
+   "konular": {
+    "cografi-konum": "Türkiye'nin coğrafi konumu, yer şekilleri ve jeomorfoloji",
+    "iklim-bitki": "İklim ve bitki örtüsü",
+    "nufus-yerlesme": "Nüfus ve yerleşme",
+    "ekonomik-cografya": "Ekonomik coğrafya",
+    "ulasim-ticaret-turizm": "Ulaşım, ticaret ve turizm",
+    "bolgeler": "Bölgeler ve bölgesel kalkınma projeleri"
+   }
+  },
+  "kpss_ags_egitim": {
+   "ad": "AGS Eğitim Bilimleri",
+   "test": "ags",
+   "konular": {
+    "ogretim-ilke-ve-yontemleri": "Öğretim ilke ve yöntemleri",
+    "sinif-yonetimi": "Sınıf yönetimi",
+    "ogretim-teknolojileri": "Öğretim teknolojileri ve materyal tasarımı",
+    "program-gelistirme": "Program geliştirme",
+    "olcme-ve-degerlendirme": "Ölçme ve değerlendirme",
+    "ogrenme-psikolojisi": "Öğrenme psikolojisi",
+    "gelisim-psikolojisi": "Gelişim psikolojisi",
+    "rehberlik-ve-ozel-egitim": "Rehberlik ve özel eğitim"
+   }
+  },
+  "kpss_ags_mevzuat": {
+   "ad": "AGS Mevzuat",
+   "test": "ags",
+   "konular": {
+    "ogretmenlik-meslegi-kanunu": "7528 sayılı Öğretmenlik Mesleği Kanunu",
+    "milli-egitim-temel-kanunu": "1739 sayılı Millî Eğitim Temel Kanunu",
+    "devlet-memurlari-kanunu": "657 sayılı Devlet Memurları Kanunu",
+    "diger-mevzuat": "Diğer eğitim mevzuatı"
+   }
+  },
   "kpss_oabt_beden_egitimi": {
    "ad": "ÖABT beden egitimi",
    "test": "beden-egitimi",
@@ -316,6 +394,14 @@
   "kpss_oabt_okul_oncesi": {
    "ad": "ÖABT okul oncesi",
    "test": "okul-oncesi",
+   "konular": {
+    "alan-bilgisi": "Alan bilgisi",
+    "alan-egitimi": "Alan eğitimi"
+   }
+  },
+  "kpss_oabt_ozel_egitim": {
+   "ad": "ÖABT özel eğitim",
+   "test": "ozel-egitim",
    "konular": {
     "alan-bilgisi": "Alan bilgisi",
     "alan-egitimi": "Alan eğitimi"

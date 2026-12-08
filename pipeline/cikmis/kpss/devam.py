@@ -26,7 +26,7 @@ from .ortak import (
 
 # ÖABT etiketleme grupları (ajan başına bir grup; çıktı tam-oabt-<grup>-A.json): benzer branşlar birlikte.
 OABT_GRUPLARI = {
-    "g1": ("beden-egitimi", "okul-oncesi", "rehberlik"),
+    "g1": ("beden-egitimi", "okul-oncesi", "rehberlik", "ozel-egitim"),
     "g2": ("biyoloji", "fen-bilimleri", "kimya"),
     "g3": ("fizik", "matematik-lise", "ilkogretim-matematik"),
     "g4": ("cografya", "tarih", "sosyal-bilgiler"),
