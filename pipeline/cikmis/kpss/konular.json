@@ -226,7 +226,7 @@
    }
   },
   "kpss_ags_sozel": {
-   "ad": "AGS Sözel",
+   "ad": "AGS Sözel Yetenek",
    "test": "ags",
    "konular": {
     "paragraf": "Paragraf",
@@ -241,7 +241,7 @@
    }
   },
   "kpss_ags_sayisal": {
-   "ad": "AGS Sayısal",
+   "ad": "AGS Sayısal Yetenek",
    "test": "ags",
    "konular": {
     "temel-kavramlar": "Temel kavramlar ve sayılar",
@@ -268,7 +268,7 @@
    }
   },
   "kpss_ags_cografya": {
-   "ad": "AGS Coğrafya",
+   "ad": "AGS Türkiye Coğrafyası",
    "test": "ags",
    "konular": {
     "cografi-konum": "Türkiye'nin coğrafi konumu, yer şekilleri ve jeomorfoloji",
@@ -280,7 +280,7 @@
    }
   },
   "kpss_ags_egitim": {
-   "ad": "AGS Eğitim Bilimleri",
+   "ad": "AGS Eğitim Bilimleri ve Türk Millî Eğitim Sistemi",
    "test": "ags",
    "konular": {
     "ogretim-ilke-ve-yontemleri": "Öğretim ilke ve yöntemleri",
