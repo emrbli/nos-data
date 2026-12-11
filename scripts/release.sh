@@ -9,6 +9,8 @@
 #   scripts/release.sh --cikmis-kpss [--dry-run]
 #                                 # KPSS: yalnız dist/cikmis-kpss.json, cikmis-kpss-gorsel.json ve
 #                                 # cikmis-kpss-gorsel-<ders>.bin'i son (latest) release'e EKLER (YKS ve nos.db'ye dokunmaz)
+#   scripts/release.sh --takvim [--dry-run]
+#                                 # yalnız dist/takvim.json'ı (pipeline/takvim) son release'e yükle/değiştir
 #
 # dist/cikmis.json ve cikmis-gorsel.{json,bin} (pipeline/cikmis) varsa yeni
 # release'e de eklenir. Uygulama onu releases/latest/download/cikmis.json'dan alır.
@@ -24,16 +26,35 @@ REPO="emrbli/nos-data"
 DRY_RUN=0
 CIKMIS_ONLY=0
 KPSS_ONLY=0
+TAKVIM_ONLY=0
 for arg in "$@"; do
   case "$arg" in
     --dry-run) DRY_RUN=1 ;;
     --cikmis) CIKMIS_ONLY=1 ;;
     --cikmis-kpss) KPSS_ONLY=1 ;;
+    --takvim) TAKVIM_ONLY=1 ;;
     *) echo "release HATA: bilinmeyen argüman $arg" >&2; exit 1 ;;
   esac
 done
 
 die() { echo "release HATA: $*" >&2; exit 1; }
+
+if [[ $TAKVIM_ONLY -eq 1 ]]; then
+  T="$DIST/takvim.json"
+  [[ -f "$T" ]] || die "dist/takvim.json yok — önce 'uv run python -m pipeline.takvim.uret'."
+  python3 -c "import json,sys;d=json.load(open(sys.argv[1]));assert d['surum']==1 and d['olaylar'] and '+yerel' not in d['kaynak']" "$T" \
+    || die "dist/takvim.json geçersiz (sürüm, olaylar ya da commit edilmemiş kaynak)."
+  TAG=$(gh release view --repo "$REPO" --json tagName -q .tagName) || die "latest release bulunamadı."
+  SHA=$(shasum -a 256 "$T" | cut -d' ' -f1)
+  echo "tag:    $TAG (latest; yalnız takvim.json)"
+  echo "dosya:  takvim.json sha256 $SHA"
+  if [[ $DRY_RUN -eq 1 ]]; then echo "(dry-run, yüklenmedi)"; exit 0; fi
+  gh release upload "$TAG" "$T" --repo "$REPO" --clobber
+  got=$(gh release view "$TAG" --repo "$REPO" --json assets -q '.assets[]|select(.name=="takvim.json")|.digest')
+  [[ "$got" == "sha256:$SHA" ]] && echo "OK    takvim.json" || die "takvim.json yüklenen sha256 farklı: $got"
+  echo "Pin için: \"sha256_takvim\": \"$SHA\" (tag $TAG)"
+  exit 0
+fi
 
 if [[ $KPSS_ONLY -eq 1 ]]; then
   [[ $CIKMIS_ONLY -eq 0 ]] || die "--cikmis ile --cikmis-kpss birlikte verilmez."
