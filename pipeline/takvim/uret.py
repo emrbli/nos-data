@@ -36,7 +36,10 @@ def site_olaylari(site: Path) -> tuple[list[dict], str]:
     ham = subprocess.run(
         ["npx", "tsx", "--tsconfig", "tsconfig.json", str(DISARI)], cwd=site, check=True, capture_output=True, text=True
     ).stdout
-    commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=site, check=True, capture_output=True, text=True).stdout.strip()
+    # Takvim dosyalarına dokunan son commit (site HEAD'i değil): çıktı yalnız takvim değişince değişir, pin oynamaz.
+    commit = subprocess.run(
+        ["git", "log", "-1", "--format=%h %cI", "--", "lib/sinav-takvimi.ts", "content/kaynak.ts"], cwd=site, check=True, capture_output=True, text=True
+    ).stdout.strip()
     kirli = subprocess.run(["git", "status", "--porcelain", "lib/sinav-takvimi.ts", "content/kaynak.ts"], cwd=site, capture_output=True, text=True).stdout.strip()
     return json.loads(ham), commit + ("+yerel-degisiklik" if kirli else "")
 
@@ -101,8 +104,9 @@ def main() -> None:
         raise SystemExit(f"nosakademi-web takviminde commit edilmemiş değişiklik var ({commit}); yayımlanmış kaynaktan üret ya da --kirli")
     veri = {
         "surum": 1,
-        "uretim": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
-        "kaynak": f"nosakademi-web lib/sinav-takvimi.ts@{commit}",
+        # Deterministik: üretim anı yerine kaynağın commit anı (aynı takvim aynı sha256).
+        "uretim": commit.split(" ")[1].split("+")[0] if " " in commit else "",
+        "kaynak": f"nosakademi-web lib/sinav-takvimi.ts@{commit.split(' ')[0]}{'+yerel-degisiklik' if commit.endswith('+yerel-degisiklik') else ''}",
         "olaylar": donustur(olaylar),
     }
     DIST.mkdir(exist_ok=True)
