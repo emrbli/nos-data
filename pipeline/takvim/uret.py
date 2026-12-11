@@ -74,7 +74,8 @@ def donustur(olaylar: list[dict]) -> list[dict]:
             continue
         ortak = {
             "sinav": "yks" if o["sinav"] == "YKS" else "kpss",
-            "hedefler": [] if o["sinav"] == "YKS" else hedefler(o),
+            # `kapsar`: olayın kendi sınavı dışında ilgilendirdiği sınavlar (site, 2026-12-11; ör. KPSS-x/2 tercihi).
+            "hedefler": [] if o["sinav"] == "YKS" else sorted(set(hedefler(o)) | {k for k in o.get("kapsar") or [] if k in KPSS_KODLARI}),
             "durum": o["durum"],
             "kaynakUrl": url,
         }
